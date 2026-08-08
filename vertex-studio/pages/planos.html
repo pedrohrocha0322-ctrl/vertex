@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Planos — Vertex Studio</title>
+  <meta name="description" content="Conheça os planos da Vertex Studio: Essencial, Profissional e Personalizado." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="../assets/logos/vertex-logo.svg" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand" aria-label="Vertex Studio">
+        <span class="brand-logo">
+          <img src="../assets/logos/vertex-logo.svg" alt="Vertex Studio" />
+        </span>
+      </a>
+
+      <nav aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="../index.html">Início</a></li>
+          <li><a href="../index.html#solucoes">Soluções</a></li>
+          <li><a href="../index.html#como-funciona">Como funciona</a></li>
+          <li><a href="planos.html" class="active">Planos</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="login.html" class="btn btn-ghost">Entrar</a>
+        <a href="contato.html" class="btn btn-primary">Começar</a>
+        <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== PAGE HERO ========== -->
+  <section class="page-hero">
+    <div class="container reveal">
+      <span class="section-eyebrow">Planos</span>
+      <h1>Planos que crescem com o seu negócio.</h1>
+      <p>Comece com o essencial e evolua conforme a sua operação demanda. Transparência, flexibilidade e suporte de verdade.</p>
+    </div>
+  </section>
+
+  <!-- ========== PLANOS ========== -->
+  <section class="plans" style="padding-top: 32px;">
+    <div class="container">
+      <div class="plans-grid">
+        <article class="plan reveal">
+          <div class="plan-name">Essencial</div>
+          <h3>Para começar</h3>
+          <div class="price"><strong>R$ --</strong><span>/mês</span></div>
+          <ul>
+            <li>1 solução ativa</li>
+            <li>Até 1 usuário</li>
+            <li>Suporte por e-mail</li>
+            <li>Atualizações incluídas</li>
+            <li>Painel básico</li>
+          </ul>
+          <button class="btn btn-ghost" data-plan="Essencial">Selecionar</button>
+        </article>
+
+        <article class="plan featured reveal">
+          <span class="plan-tag">Mais escolhido</span>
+          <div class="plan-name">Profissional</div>
+          <h3>Para crescer</h3>
+          <div class="price"><strong>R$ --</strong><span>/mês</span></div>
+          <ul>
+            <li>Até 4 soluções ativas</li>
+            <li>Usuários ilimitados</li>
+            <li>Suporte prioritário</li>
+            <li>Painel avançado de indicadores</li>
+            <li>Integrações premium</li>
+            <li>Onboarding guiado</li>
+          </ul>
+          <button class="btn btn-primary" data-plan="Profissional">Assinar agora</button>
+        </article>
+
+        <article class="plan reveal">
+          <div class="plan-name">Personalizado</div>
+          <h3>Para ir além</h3>
+          <div class="price"><strong>Sob medida</strong></div>
+          <ul>
+            <li>Soluções sob demanda</li>
+            <li>Equipe dedicada</li>
+            <li>SLA personalizado</li>
+            <li>Roadmap conjunto</li>
+            <li>Onboarding premium</li>
+            <li>Consultoria estratégica</li>
+          </ul>
+          <button class="btn btn-ghost" data-plan="Personalizado">Solicitar proposta</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== COMPARAÇÃO ========== -->
+  <section>
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-eyebrow">Comparação</span>
+        <h2>O que está incluído em cada plano.</h2>
+        <p>Uma visão clara para você escolher com confiança.</p>
+      </div>
+
+      <div class="card reveal" style="padding: 0; overflow: hidden;">
+        <table style="width: 100%; border-collapse: collapse;">
+          <thead>
+            <tr style="background: var(--color-bg);">
+              <th style="text-align: left; padding: 18px 22px; font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-secondary);">Recurso</th>
+              <th style="padding: 18px 22px; font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-secondary);">Essencial</th>
+              <th style="padding: 18px 22px; font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-deep); background: #fff;">Profissional</th>
+              <th style="padding: 18px 22px; font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-secondary);">Personalizado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-top: 1px solid var(--color-line);">
+              <td style="padding: 16px 22px; font-weight: 600; color: var(--color-deep);">Soluções ativas</td>
+              <td style="padding: 16px 22px; text-align: center; color: var(--color-muted);">1</td>
+              <td style="padding: 16px 22px; text-align: center; color: var(--color-deep); font-weight: 600; background: rgba(7,26,51,0.03);">Até 4</td>
+              <td style="padding: 16px 22px; text-align: center; color: var(--color-muted);">Ilimitado</td>
+            </tr>
+            <tr style="border-top: 1px solid var(--color-line);">
+              <td style="padding: 16px 22px; font-weight: 600; color: var(--color-deep);">Usuários</td>
+              <td style="padding: 16px 22px; text-align: center; color: var(--color-muted);">1</td>
+              <td style="padding: 16px 22px; text-align: center; color: var(--color-deep); font-weight: 600; background: rgba(7,26,51,0.03);">Ilimitados</td>
+              <td style="padding: 16px 22px; text-align: center; color: var(--color-muted);">Ilimitados</td>
+            </tr>
+            <tr style="border-top: 1px solid var(--color-line);">
+              <td style="padding: 16px 22px; font-weight: 600; color: var(--color-deep);">Suporte</td>
+              <td style="padding: 16px 22px; text-align: center; color: var(--color-muted);">E-mail</td>
+              <td style="padding: 16px 22px; text-align: center; color: var(--color-deep); font-weight: 600; background: rgba(7,26,51,0.03);">Prioritário</td>
+              <td style="padding: 16px 22px; text-align: center; color: var(--color-muted);">Dedicado</td>
+            </tr>
+            <tr style="border-top: 1px solid var(--color-line);">
+              <td style="padding: 16px 22px; font-weight: 600; color: var(--color-deep);">Integrações</td>
+              <td style="padding: 16px 22px; text-align: center; color: var(--color-muted);">Básicas</td>
+              <td style="padding: 16px 22px; text-align: center; color: var(--color-deep); font-weight: 600; background: rgba(7,26,51,0.03);">Avançadas</td>
+              <td style="padding: 16px 22px; text-align: center; color: var(--color-muted);">Personalizadas</td>
+            </tr>
+            <tr style="border-top: 1px solid var(--color-line);">
+              <td style="padding: 16px 22px; font-weight: 600; color: var(--color-deep);">Onboarding</td>
+              <td style="padding: 16px 22px; text-align: center; color: var(--color-muted);">Documentação</td>
+              <td style="padding: 16px 22px; text-align: center; color: var(--color-deep); font-weight: 600; background: rgba(7,26,51,0.03);">Guiado</td>
+              <td style="padding: 16px 22px; text-align: center; color: var(--color-muted);">Premium</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA ========== -->
+  <section class="cta" style="padding-top: 0;">
+    <div class="container">
+      <div class="cta-card reveal">
+        <h2>Pronto para começar?</h2>
+        <p>Escolha um plano ou converse com nosso time para encontrar a melhor solução.</p>
+        <div class="cta-actions">
+          <a href="contato.html" class="btn btn-primary btn-arrow">Falar com a Vertex</a>
+          <a href="../index.html#solucoes" class="btn btn-ghost">Ver soluções</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo">
+            <img src="../assets/logos/vertex-logo.svg" alt="Vertex Studio" />
+          </div>
+          <p>Tecnologia que transforma ideias em soluções. Um estúdio digital para o seu negócio.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Plataforma</h4>
+          <ul>
+            <li><a href="../index.html#solucoes">Soluções</a></li>
+            <li><a href="../index.html#como-funciona">Como funciona</a></li>
+            <li><a href="planos.html">Planos</a></li>
+            <li><a href="login.html">Entrar</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Empresa</h4>
+          <ul>
+            <li><a href="../index.html#sobre">Sobre</a></li>
+            <li><a href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <ul>
+            <li><a href="contato.html">Fale conosco</a></li>
+            <li><a href="contato.html">Suporte</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Vertex Studio. Todos os direitos reservados.</span>
+        <span>Construído com cuidado.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

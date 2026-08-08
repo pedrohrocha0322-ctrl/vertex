@@ -1,0 +1,12 @@
+<!-- Placeholder SVG for Vertex Studio logo. Substitua este arquivo pela logo definitiva quando disponível. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60" role="img" aria-label="Vertex Studio">
+  <defs>
+    <linearGradient id="vg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0A2A55"/>
+      <stop offset="100%" stop-color="#12345A"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="56" height="56" rx="14" fill="url(#vg)"/>
+  <path d="M30 14 L46 44 L14 44 Z" fill="#FFFFFF" opacity="0.95"/>
+  <text x="70" y="38" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#071A33" letter-spacing="2">VERTEX</text>
+</svg>
